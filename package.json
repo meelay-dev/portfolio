@@ -1,0 +1,13 @@
+{
+  "name": "portfolio",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Professional engineering portfolio with source-grounded case studies",
+  "scripts": {
+    "serve": "node scripts/serve.mjs",
+    "test": "node --test scripts/site.test.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
