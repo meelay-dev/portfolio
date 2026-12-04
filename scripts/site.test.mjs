@@ -35,3 +35,14 @@ test('no unpublished performance metrics', async()=>{
     assert.doesNotMatch(content,/\b\d+% (?:improvement|reduction|increase|faster)/i);
   }
 });
+
+test('engineering stories retain working section links and a next story', async () => {
+  for (const page of pages.slice(1)) {
+    const html = await readFile(resolve(root, page), 'utf8');
+    const targets = new Set([...html.matchAll(/\bid="([^"]+)"/g)].map(match => match[1]));
+    for (const match of html.matchAll(/href="#([^"]+)"/g)) assert.ok(targets.has(match[1]), page);
+    assert.match(html, /aria-label="Next engineering story"/);
+    assert.match(html, /Conceptual workflow/);
+    assert.match(html, /Engineering verification/);
+  }
+});
