@@ -6,16 +6,16 @@
     <meta name="viewport" content="width=device-width,initial-scale=1">
     <meta name="theme-color" content="#fcf9f7">
     <meta name="description"
-        content="Built Flutter iPad interfaces connected to a robotic rehabilitation system, including EMG and force visualizations.">
+        content="MELTz is a robot-assisted hand rehabilitation system with an iPad application.">
     <meta property="og:type" content="website">
-    <meta property="og:title" content="MELTz · Robot-assisted hand rehabilitation">
+    <meta property="og:title" content="MELTz Rehabilitation · When software meets the physical world">
     <meta property="og:description"
-        content="Built Flutter iPad interfaces connected to a robotic rehabilitation system, including EMG and force visualizations.">
+        content="MELTz is a robot-assisted hand rehabilitation system with an iPad application.">
     <meta name="color-scheme" content="light dark">
-    <title>MELTz · Robot-assisted hand rehabilitation · Myint Myint Htwe</title>
+    <title>MELTz Rehabilitation · When software meets the physical world · Lillian Myint</title>
     <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
     <script src="../assets/theme.js"></script>
-    <link rel="stylesheet" href="../assets/style.css?v=c6ca41bc4f">
+    <link rel="stylesheet" href="../assets/style.css?v=8b99ab7672">
     <script src="../assets/main.js" defer></script>
 </head>
 
@@ -36,76 +36,39 @@
         <section class="case-hero">
             <div class="container"><a class="back" href="../index.html#work">← ALL PROJECTS</a>
                 <div class="eyebrow">PROJECT 02 / HUMAN-CENTERED TECHNOLOGY</div>
-                <h1 class="case-title">MELTz · Robot-assisted hand rehabilitation<span
-                        style="color:var(--accent)">.</span></h1>
-                <p class="case-lead">Developing the user-facing iPad application for a robot-assisted hand
-                    rehabilitation project, linking clinical-facing interfaces to hardware signals.</p>
+                <h1 class="case-title">MELTz Rehabilitation</h1>
+                <p class="case-lead">When software meets the physical world</p>
                 <div class="case-summary">
-                    <div class="fact"><span>ROLE</span><b>Mid-Senior Frontend Engineer (CV title)</b></div>
+                    <div class="fact"><span>ROLE</span><b>Mid-Senior Frontend Engineer</b></div>
                     <div class="fact"><span>CONTEXT</span><b>Marvel Co., Ltd. · Client assignment: MELTIN Inc.</b></div>
                     <div class="fact"><span>PERIOD</span><b>November 2022 – September 2023</b></div>
                 </div>
             </div>
         </section>
         <div class="container case-body">
-            <aside class="case-nav" aria-label="Project navigation"><strong>ON THIS PAGE</strong><a
-                    href="#overview">01 / Overview</a><a href="#contribution">02 / My contribution</a><a
-                    href="#lessons">03 / Engineering perspective</a><a href="#boundaries">04 / Disclosure boundaries</a>
+            <aside class="case-nav" aria-label="Project navigation">
+                <strong>ON THIS PAGE</strong><a href="#overview">Context</a><a href="#challenge">Challenge</a><a href="#contribution">My contribution</a><a href="#approach">Engineering approach</a><a href="#verification">Verification</a><a href="#lessons">Engineering reflection</a><a href="#boundaries">Scope</a>
             </aside>
-            <div class="case-content">
-                <section id="overview">
-                    <div class="eyebrow">01 / CONTEXT</div>
-                    <h2>The project</h2>
-                    <p>A Flutter iPad application developed as part of a hand rehabilitation system at MELTIN. The
-                        publicly documented MELTz product uses electromyography signals and robotic assistance to
-                        support guided hand exercises. My responsibilities involved the application interface,
-                        communication with the robotic system, signal visualization, logging, localization, and iOS
-                        testing distribution — not the medical device or AI algorithms.</p>
-                    <p><strong>Public product reference:</strong> <a
-                            href="https://frontact-gl.com/en/med-information/product/meltz/features/" target="_blank"
-                            rel="noopener noreferrer">MELTz product background ↗</a> · <a
-                            href="https://frontact-gl.com/en/med-information/product/meltz/howto/" target="_blank"
-                            rel="noopener noreferrer">Official training-interface guide ↗</a>. These pages show the
-                        commercial product, not a verified recording of my exact source code or all the UI revisions I
-                        worked on.</p>
-                    <div class="chips"><span class="chip">Flutter</span><span class="chip">Dart</span><span
-                            class="chip">Figma</span><span class="chip">AWS S3</span><span class="chip">iOS</span></div>
+            <article class="case-content">
+                <section id="overview"><h2>The context</h2><p>MELTz is a robot-assisted hand rehabilitation system with an iPad application.</p><ul><li><a class="inline-link" href="https://frontact-gl.com/en/med-information/product/meltz/features/">Public product reference 1</a></li><li><a class="inline-link" href="https://frontact-gl.com/en/med-information/product/meltz/howto/">Public product reference 2</a></li></ul></section>
+                <section id="challenge"><h2>The engineering challenge</h2><p>The application had to communicate with the robot and present EMG signals and robot force in the interface.</p></section>
+                <section id="contribution"><h2>My contribution</h2><p>I created the Flutter project, implemented robot communication and signal visualizations, and worked with a manager on the interface design. I also implemented log saving and S3 uploads, added English and Japanese support, and prepared TestFlight deployment.</p></section>
+                <section id="approach"><h2>The engineering approach</h2><p>The Flutter interface displayed signals received from the robot. Log saving and upload were separate app responsibilities that supported review outside the immediate interface.</p>
+                    <figure class="story-diagram">
+                        <figcaption>Conceptual workflow</figcaption>
+                        <ol><li>Robot signals</li><li>Flutter iPad interface</li><li>EMG and force displays</li></ol>
+                    </figure>
                 </section>
-                <section id="contribution">
-                    <div class="eyebrow">02 / RESPONSIBILITIES</div>
-                    <h2>What I worked on</h2>
-                    <ul>
-                        <li>Created the Flutter application project from scratch.</li>
-                        <li>Worked with a manager on Figma UI/UX designs and implemented application screens.</li>
-                        <li>Implemented communication between the iPad application and robot system.</li>
-                        <li>Built visualizations for EMG wave signals and robot force.</li>
-                        <li>Implemented log saving and uploads to Amazon S3.</li>
-                        <li>Added English/Japanese language support and prepared TestFlight deployment.</li>
-                    </ul>
+                <section id="verification"><h2>Engineering verification</h2><p>I prepared TestFlight deployment. The public product references describe the application in use.</p></section>
+                <section id="lessons"><h2>Engineering reflection</h2><p>The project illustrates the engineering boundary between hardware communication and software feedback.</p></section>
+                <section id="boundaries"><h2>Scope and confidentiality</h2>
+                    <p>This account describes my own contributions and uses a conceptual diagram to explain the workflow.</p>
                 </section>
-                <section id="lessons">
-                    <div class="eyebrow">03 / ENGINEERING</div>
-                    <h2>What this experience demonstrates</h2>
-                    <ul>
-                        <li>Handling the boundary between application state, visual feedback, and hardware
-                            communication.</li>
-                        <li>Designing interfaces around signal data in a sensitive, human-centered domain.</li>
-                        <li>Delivering cross-platform application functionality with release and logging considerations.
-                        </li>
-                    </ul>
-                    <p class="disclaimer">These are engineering themes illustrated by the documented work, not claims
-                        about proprietary internal system architecture or measured business outcomes.</p>
-                </section>
-                <section id="boundaries">
-                    <div class="eyebrow">04 / INTEGRITY</div>
-                    <h2>Scope and confidentiality</h2>
-                    <div class="evidence"><b>Clear ownership. Responsible disclosure.</b>No clinical outcomes, patient
-                        records, proprietary robotic protocols, or private source code are published. The public product
-                        links are contextual references from FrontAct; they do not imply authorship of the website, the
-                        robotic hardware, the proprietary AI, or every current product interface. This description is
-                        based on stated responsibilities, not a claim of clinical validation.</div>
-                </section><a class="btn btn-ghost" href="../index.html#work">← Back to all projects</a>
-            </div>
+                <nav class="story-next" aria-label="Next engineering story">
+                    <p class="eyebrow">Next engineering story</p>
+                    <a class="inline-link" href="marketplace.html">SEKAOKU Marketplace · Connecting the layers of a digital product</a>
+                </nav>
+            </article>
         </div>
     </main>
     <footer class="footer">
