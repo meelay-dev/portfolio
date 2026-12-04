@@ -16,7 +16,7 @@ for (const page of pages) {
     const all = [...text.matchAll(/(?:href|src)="([^"]+)"/g)].map(m=>m[1]);
     for (const link of all) {
       if (/^(https?:|mailto:|#)/.test(link)) continue;
-      const dest = link.split('#')[0];
+      const dest = link.split(/[?#]/)[0];
       if (!dest) continue;
       const path = resolve(dirname(resolve(root,page)),dest);
       assert.ok(path.startsWith(root+sep), `link escapes root: ${link}`);
