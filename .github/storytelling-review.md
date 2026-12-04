@@ -27,7 +27,7 @@ Each detail page uses context, challenge, contribution, approach, verification, 
 
 ## Open factual items
 
-- SoftBank's assignment start is documented as October 2023. Confirm the end date and the exact public-facing client attribution before changing either.
+- SoftBank's assignment ran from October 2023 to May 31, 2025. The candidate confirmed the end date. Confirm the precise public-facing client attribution.
 - Confirm release validation for MELTz beyond TestFlight preparation, and the verification methods for Smart Food Locker. Add specific checks once verified.
 - Candidate review is requested for the editorial reflections and first-person mindset wording. The detail pages frame reflections as engineering takeaways from the documented work.
 - Any figures for scale, adoption, business impact or performance require approved evidence. Current availability, immigration status and current employment were outside the scope of the review.
