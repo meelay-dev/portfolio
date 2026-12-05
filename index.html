@@ -15,7 +15,7 @@
     <title>Software Engineer — Java Backend &amp; Full-Stack · Myint Myint Htwe</title>
     <link rel="icon" href="./assets/favicon.svg" type="image/svg+xml">
     <script src="./assets/theme.js"></script>
-    <link rel="stylesheet" href="./assets/style.css?v=abea58775a">
+    <link rel="stylesheet" href="./assets/style.css?v=61b91d6c66">
     <script src="./assets/main.js" defer></script>
 </head>
 
@@ -33,12 +33,12 @@
         </nav>
     </header>
     <main id="main">
-        <section class="hero">
+        <section class="hero notebook-hero" aria-labelledby="intro-title">
             <div class="container">
                 <div class="reveal">
                     <div class="eyebrow">Java backend software engineer · Auckland, NZ</div>
-                    <h1>Lillian <em>Myint</em></h1>
-                    <p class="hero-summary">I’m a Java backend software engineer in Auckland. Across nearly six years of commercial work in Japan, I moved from business applications and marketplaces to rehabilitation software and enterprise Java services.</p>
+                    <h1 id="intro-title">Lillian <em>Myint</em></h1>
+                    <p class="hero-summary">I build and maintain Java services. Nearly six years of commercial engineering in Japan took me from cross-border commerce to robot-assisted rehabilitation and enterprise backend work.</p>
                     <div class="btn-row">
                         <a class="btn btn-primary" href="#work">Explore my work</a>
                         <a class="btn btn-ghost" href="https://meelay-dev.github.io/meelay-dev/lillian-myint-engineering-portfolio.pdf">View portfolio PDF</a>
@@ -48,6 +48,13 @@
                 </div>
             </div>
         </section>
+        <nav class="chapter-index container" aria-label="Portfolio chapters">
+            <a href="#work"><span>01</span> Selected work</a>
+            <a href="#experience"><span>02</span> Experience</a>
+            <a href="#approach"><span>03</span> Approach</a>
+            <a href="#expertise"><span>04</span> Capabilities</a>
+            <a href="#contact"><span>05</span> Contact</a>
+        </nav>
         <section class="section" id="work">
             <div class="container">
                 <div class="section-top">
@@ -55,7 +62,7 @@
                         <div class="eyebrow">01 / SELECTED WORK</div>
                         <h2 class="section-heading">Selected <em>engineering work</em></h2>
                     </div>
-                    <p class="section-note">Different systems. One engineering mindset. Four stories about the people and workflows the software had to serve.</p>
+                    <p class="section-note">Different systems. One engineering mindset. Four commercial projects that show how I work across backend systems, interfaces, and connected devices.</p>
                 </div>
                 <div class="filter-bar" role="group" aria-label="Filter projects by discipline"><button type="button"
                         class="filter-btn" data-filter="all" aria-pressed="true">All projects</button><button
@@ -74,7 +81,7 @@
                                 <span>Maintain</span><i>→</i><span>Validate</span><i>→</i><span>Document</span></div>
                         </div>
                         <div class="project-body"><span class="project-index">01 / ENTERPRISE BACKEND</span>
-                            <p class="project-name">SoftBank Internet Service</p><h3>Engineering for reliability</h3>
+                            <h3>SoftBank Internet Service</h3><p class="project-name">Engineering for reliability</p>
                             <p>In a commercial telecom service, new work had to fit an established Java backend.</p><p>I developed and maintained assigned features and documented new behavior for the team.</p>
                             <p class="diagram-caption">Conceptual illustration</p><div class="chips"><span class="chip">Java</span><span class="chip">Backend</span><span
                                     class="chip">Testing</span><span class="chip">Telecommunications</span></div><a
@@ -95,7 +102,7 @@
                             <div class="device" aria-hidden="true"></div>
                         </div>
                         <div class="project-body"><span class="project-index">02 / HUMAN-CENTERED TECHNOLOGY</span>
-                            <p class="project-name">MELTz Rehabilitation</p><h3>When software meets the physical world</h3>
+                            <h3>MELTz Rehabilitation</h3><p class="project-name">When software meets the physical world</p>
                             <p>MELTz is a robot-assisted hand rehabilitation system with an iPad application.</p><p>I created the Flutter project, implemented robot communication and signal visualizations, and worked with a manager on the interface design. I also implemented log saving and S3 uploads, added English and Japanese support, and prepared TestFlight deployment.</p>
                             <p class="diagram-caption">Conceptual illustration</p><div class="chips"><span class="chip">Flutter</span><span class="chip">Dart</span><span
                                     class="chip">Figma</span><span class="chip">AWS S3</span><span
@@ -114,7 +121,7 @@
                             </div>
                         </div>
                         <div class="project-body"><span class="project-index">03 / CROSS-PLATFORM PRODUCT</span>
-                            <p class="project-name">SEKAOKU Marketplace</p><h3>Connecting the layers of a digital product</h3>
+                            <h3>SEKAOKU Marketplace</h3><p class="project-name">Connecting the layers of a digital product</p>
                             <p>SEKAOKU supports cross-border auctions and commerce between sellers in Japan and international buyers.</p><p>I built and maintained account and address interfaces, developed backend APIs and database tables, contributed to the Flutter Android app, and implemented server-side email and error alerts.</p>
                             <p class="diagram-caption">Conceptual illustration</p><div class="chips"><span class="chip">Go</span><span class="chip">Vue.js</span><span
                                     class="chip">Flutter</span><span class="chip">PostgreSQL</span></div><a
@@ -132,7 +139,7 @@
                             </div>
                         </div>
                         <div class="project-body"><span class="project-index">04 / OPERATIONAL WORKFLOW</span>
-                            <p class="project-name">Smart Food Locker</p><h3>Turning operational complexity into usable workflows</h3>
+                            <h3>Smart Food Locker</h3><p class="project-name">Turning operational complexity into usable workflows</p>
                             <p>The application supported administration of food-locker products and orders.</p><p>I built product listing, creation, category and option screens, added order-list PDF and QR-code generation, and implemented an administrative sales chart.</p>
                             <p class="diagram-caption">Conceptual illustration</p><div class="chips"><span class="chip">Nuxt.js</span><span class="chip">Vue.js</span><span
                                     class="chip">API Integration</span><span class="chip">PDF / QR</span></div><a

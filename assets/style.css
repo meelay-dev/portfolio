@@ -1299,3 +1299,67 @@ main .section {
     text-decoration: underline;
     text-underline-offset: .2em;
 }
+
+/* Portfolio chapters share the same reading column as the stories. */
+.notebook-hero {
+    border-bottom: 1px solid var(--line);
+    background:
+        radial-gradient(ellipse at 90% 0%, var(--glow-lavender), transparent 64%),
+        radial-gradient(ellipse at 2% 100%, var(--glow-rose), transparent 58%),
+        var(--bg);
+    padding-block: clamp(2.75rem, 5vw, 4.25rem);
+}
+
+.notebook-hero h1 {
+    font-size: clamp(3.35rem, 9vw, 6.65rem);
+    letter-spacing: -.065em;
+}
+
+.notebook-hero .hero-summary {
+    max-width: 51ch;
+}
+
+.chapter-index {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(125px, 1fr));
+    gap: 1px;
+    margin-block: 1.5rem 0;
+    border: 1px solid var(--line);
+    border-radius: .8rem;
+    background: var(--line);
+}
+
+.chapter-index a {
+    min-height: 48px;
+    display: flex;
+    align-items: center;
+    gap: .55rem;
+    padding: .65rem .75rem;
+    background: var(--panel);
+    color: var(--ink);
+    font-size: .85rem;
+    font-weight: 650;
+}
+
+.chapter-index a:first-child { border-start-start-radius: .8rem; }
+.chapter-index a:last-child { border-end-end-radius: .8rem; }
+.chapter-index a:hover, .chapter-index a:focus-visible {
+    position: relative;
+    background: var(--tint);
+    color: var(--accent);
+}
+
+.chapter-index span {
+    color: var(--accent);
+    font: .74rem ui-monospace, monospace;
+}
+
+.project-grid { gap: clamp(1.25rem, 4vw, 2rem); }
+.project-card { background: var(--panel); }
+.project-card .project-name { margin-block: -.35rem .8rem; }
+
+@media (max-width: 380px) {
+    .notebook-hero h1 { font-size: clamp(2.6rem, 12vw, 3.35rem); }
+}
+
+main > section[id] { scroll-margin-top: 96px; }
