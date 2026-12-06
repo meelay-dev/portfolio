@@ -1492,3 +1492,60 @@ main > section[id] { scroll-margin-top: 96px; }
     from { transform: scaleX(0); }
     to { transform: scaleX(1); }
 }
+
+/* Chapter controls sit outside the one-column reading surface. */
+.workspace-ready {
+    width: min(calc(100% - 40px), 1120px);
+    margin: 1.5rem auto 0;
+    display: grid;
+    grid-template-columns: 180px minmax(0, 1fr);
+    gap: 1rem;
+    align-items: start;
+}
+.workspace-reading { min-width: 0; }
+.workspace-ready .workspace-nav {
+    display: flex;
+    flex-direction: column;
+    gap: .2rem;
+    margin: 0;
+    padding: .75rem;
+    position: sticky;
+    top: 105px;
+    background: var(--panel);
+}
+.workspace-label { margin: 0 .5rem .45rem; color: var(--muted); font-size: .85rem; }
+.workspace-ready .workspace-nav a { min-height: 42px; border-radius: .4rem; }
+.workspace-ready [aria-current="page"] {
+    background: var(--tint);
+    color: var(--accent);
+    box-shadow: inset 3px 0 var(--accent);
+}
+.workspace-toolbar {
+    display: flex;
+    align-items: center;
+    gap: .75rem;
+    padding: .55rem;
+    border: 1px solid var(--line);
+    border-radius: .7rem;
+    background: var(--panel2);
+    scroll-margin-top: 104px;
+}
+.workspace-toolbar[hidden], .workspace-nav a[hidden], .workspace-reading > section[hidden] { display: none; }
+.workspace-tabs { display: flex; flex: 1; flex-wrap: wrap; gap: .3rem; }
+.workspace-tabs a { display: flex; align-items: center; min-height: 42px; border-radius: .35rem; padding: .35rem .65rem; font: .85rem ui-monospace, monospace; }
+.workspace-tabs a:hover { background: var(--tint); }
+.workspace-picker { display: none; }
+.workspace-toolbar .quick-jump { flex: none; margin-left: auto; }
+.workspace .notebook-hero { border-radius: .85rem; }
+.workspace-reading > section:focus { outline: none; }
+@media (prefers-reduced-motion: no-preference) {
+    .workspace-ready .workspace-reading > section:not([hidden]) { animation: console-enter .28s ease-out; }
+}
+@media (max-width: 820px) {
+    .workspace-ready { display: block; width: min(calc(100% - 24px), 760px); }
+    .workspace-ready .workspace-nav, .workspace-tabs { display: none; }
+    .workspace-picker { display: flex; align-items: center; gap: .4rem; min-width: 0; font-size: .875rem; }
+    .workspace-picker select { min-width: 0; max-width: 100%; min-height: 42px; background: var(--panel); color: var(--ink); border: 1px solid var(--line-strong); border-radius: .45rem; font: inherit; }
+    .workspace-toolbar { gap: .4rem; scroll-margin-top: 78px; }
+    .workspace-toolbar kbd { display: none; }
+}

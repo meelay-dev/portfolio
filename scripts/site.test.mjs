@@ -9,7 +9,7 @@ for (const page of pages) {
     const text = await readFile(resolve(root,page),'utf8');
     assert.match(text, /<!doctype html>/i);
     assert.match(text, /<html lang="en">/);
-    assert.match(text, /<main id="main">/);
+    assert.match(text, /<main\b[^>]*\bid="main"[^>]*>/);
     assert.match(text, /<meta name="description"/);
     assert.match(text, /<title>/);
     assert.match(text, /href="#main"/);
