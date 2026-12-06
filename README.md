@@ -1,6 +1,17 @@
-# Myint Myint Htwe · Engineering Portfolio
+# Lillian Myint
 
-A software engineering portfolio featuring four professional projects from my work in Japan. Built with HTML, CSS, and JavaScript, with no external dependencies.
+I’m a software engineer in Auckland with nearly six years of commercial engineering experience in Japan. My work spans Java backend services, Go APIs, Vue.js interfaces, and Flutter apps.
+
+**[Visit my engineering portfolio →](https://meelay-dev.github.io/portfolio/)**
+
+## Project Highlights
+
+- [SoftBank Internet Service](https://meelay-dev.github.io/portfolio/case-studies/softbank.html) · Maintained and extended a Java backend and verified changes with unit and integration tests.
+- [MELTz Rehabilitation](https://meelay-dev.github.io/portfolio/case-studies/rehabilitation.html) · Built a Flutter iPad app that communicated with a hand rehabilitation robot.
+- [SEKAOKU Marketplace](https://meelay-dev.github.io/portfolio/case-studies/marketplace.html) · Built Go APIs and Vue.js account interfaces and contributed to the Flutter Android app.
+- [Smart Food Locker](https://meelay-dev.github.io/portfolio/case-studies/smart-food-locker.html) · Built product administration screens, order-list PDF exports, QR-code generation, and a sales chart.
+
+This site is built with HTML, CSS, and JavaScript and hosted on GitHub Pages.
 
 ## Run locally
 
