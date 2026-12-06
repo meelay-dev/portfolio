@@ -15,8 +15,8 @@
     <title>Software Engineer — Java Backend &amp; Full-Stack · Myint Myint Htwe</title>
     <link rel="icon" href="./assets/favicon.svg" type="image/svg+xml">
     <script src="./assets/theme.js"></script>
-    <link rel="stylesheet" href="./assets/style.css?v=61b91d6c66">
-    <script src="./assets/main.js" defer></script>
+    <link rel="stylesheet" href="./assets/style.css?v=759536606a">
+    <script src="./assets/main.js?v=f11b604429" defer></script>
 </head>
 
 <body><a class="skip-link" href="#main">Skip to main content</a>
@@ -35,15 +35,24 @@
     <main id="main">
         <section class="hero notebook-hero" aria-labelledby="intro-title">
             <div class="container">
-                <div class="reveal">
-                    <div class="eyebrow">Java backend software engineer · Auckland, NZ</div>
-                    <h1 id="intro-title">Lillian <em>Myint</em></h1>
-                    <p class="hero-summary">I build and maintain Java services. Nearly six years of commercial engineering in Japan took me from cross-border commerce to robot-assisted rehabilitation and enterprise backend work.</p>
-                    <div class="btn-row">
-                        <a class="btn btn-primary" href="#work">Explore my work</a>
-                        <a class="btn btn-ghost" href="https://meelay-dev.github.io/meelay-dev/lillian-myint-engineering-portfolio.pdf">View portfolio PDF</a>
-                        <a class="btn btn-ghost" href="https://github.com/meelay-dev">GitHub</a>
-                        <a class="btn btn-ghost" href="https://www.linkedin.com/in/myint-myint-htwe/">LinkedIn</a>
+                <div class="portfolio-cover">
+                    <div class="cover-bar">
+                        <span><span aria-hidden="true">/</span> Lillian’s portfolio</span>
+                        <button type="button" class="quick-jump" data-quick-jump hidden>Jump to <kbd aria-hidden="true">Ctrl / ⌘ K</kbd></button>
+                    </div>
+                    <div class="cover-content">
+                        <img class="cover-portrait" src="assets/lillian-myint.webp" alt="Lillian Myint" width="640" height="640" fetchpriority="high">
+                        <div class="cover-intro">
+                            <div class="eyebrow">Java backend software engineer · Auckland, NZ</div>
+                            <h1 id="intro-title">Lillian <em>Myint</em></h1>
+                            <p class="hero-summary">I build and maintain Java services. Nearly six years of commercial engineering in Japan took me from cross-border commerce to robot-assisted rehabilitation and enterprise backend work.</p>
+                            <div class="btn-row">
+                                <a class="btn btn-primary" href="#work">Explore my work</a>
+                                <a class="btn btn-ghost" href="https://meelay-dev.github.io/meelay-dev/lillian-myint-engineering-portfolio.pdf">View portfolio PDF</a>
+                                <a class="cover-social" href="https://github.com/meelay-dev">GitHub</a>
+                                <a class="cover-social" href="https://www.linkedin.com/in/myint-myint-htwe/">LinkedIn</a>
+                            </div>
+                        </div>
                     </div>
                 </div>
             </div>
@@ -55,6 +64,16 @@
             <a href="#expertise"><span>04</span> Capabilities</a>
             <a href="#contact"><span>05</span> Contact</a>
         </nav>
+        <dialog class="jump-dialog" aria-labelledby="jump-title" data-jump-dialog>
+            <form method="dialog" class="jump-header">
+                <h2 id="jump-title">Jump to a chapter or project</h2>
+                <button type="submit" class="jump-close" aria-label="Close navigation">×</button>
+            </form>
+            <label for="jump-query">Search portfolio</label>
+            <input type="search" id="jump-query" autocomplete="off" autofocus>
+            <ul class="jump-results"></ul>
+            <p class="jump-empty" hidden>No matching chapters or projects.</p>
+        </dialog>
         <section class="section" id="work">
             <div class="container">
                 <div class="section-top">
