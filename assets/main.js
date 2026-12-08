@@ -1,4 +1,17 @@
 (() => {
+  const languageSwitch = document.querySelector('[data-language-switch]');
+  function syncLanguageLink() {
+    if (!languageSwitch) return;
+    const target = new URL(languageSwitch.href);
+    target.hash = location.hash;
+    languageSwitch.href = target.href;
+  }
+  if (languageSwitch) {
+    for (const event of ['hashchange', 'popstate']) {
+      window.addEventListener(event, syncLanguageLink);
+    }
+    syncLanguageLink();
+  }
   const menu = document.querySelector('[data-menu-toggle]');
   const links = document.querySelector('[data-nav-links]');
   if (menu && links) {
@@ -63,7 +76,10 @@
       }
     }
     function goToChapter(id) {
-      if (location.hash !== '#' + id) history.pushState(null, '', '#' + id);
+      if (location.hash !== '#' + id) {
+        history.pushState(null, '', '#' + id);
+        syncLanguageLink();
+      }
       renderChapter(true);
     }
     openTab('home');

@@ -4,11 +4,11 @@ import { readdir, readFile, access } from 'node:fs/promises';
 import { resolve, dirname, sep } from 'node:path';
 const root = resolve(import.meta.dirname, '..');
 const pages = ['index.html','case-studies/softbank.html','case-studies/rehabilitation.html','case-studies/marketplace.html','case-studies/smart-food-locker.html'];
-for (const page of pages) {
+for (const page of [...pages, ...pages.map(page => `ja/${page}`)]) {
   test(`valid essentials and relative references: ${page}`, async () => {
     const text = await readFile(resolve(root,page),'utf8');
     assert.match(text, /<!doctype html>/i);
-    assert.match(text, /<html lang="en">/);
+    assert.ok(text.includes(`<html lang="${page.startsWith('ja/') ? 'ja' : 'en'}">`));
     assert.match(text, /<main\b[^>]*\bid="main"[^>]*>/);
     assert.match(text, /<meta name="description"/);
     assert.match(text, /<title>/);
@@ -44,5 +44,20 @@ test('engineering stories retain working section links and a next story', async 
     assert.match(html, /aria-label="Next engineering story"/);
     assert.match(html, /Conceptual workflow/);
     assert.match(html, /Engineering verification/);
+  }
+});
+
+test('language links are reciprocal and both versions retain the same section anchors', async () => {
+  for (const page of pages) {
+    const versions = await Promise.all([page, `ja/${page}`].map(async file => {
+      const html = await readFile(resolve(root, file), 'utf8');
+      const link = html.match(/data-language-switch href="([^"]+)" hreflang="(en|ja)"/);
+      assert.ok(link, file);
+      const expected = file === page ? `ja/${page}` : page;
+      assert.equal(resolve(root, dirname(file), link[1]), resolve(root, expected));
+      assert.equal(link[2], file === page ? 'ja' : 'en');
+      return [...html.matchAll(/\bid="([^"]+)"/g)].map(match => match[1]);
+    }));
+    assert.deepEqual(versions[0], versions[1], page);
   }
 });
