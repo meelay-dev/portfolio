@@ -57,11 +57,10 @@
     }
     function renderChapter(moveFocus = false) {
       const fragment = location.hash.slice(1);
-      const id = chapters.has(fragment) ? fragment : fragment ? 'read-all' : 'home';
+      const id = chapters.has(fragment) ? fragment : 'home';
       openTab(id);
       picker.value = id;
-      for (const [chapter, { link, section }] of chapters) {
-        if (section) section.hidden = id !== 'read-all' && chapter !== id;
+      for (const [chapter, { link }] of chapters) {
         for (const navLink of [link, openTabs.get(chapter)]) {
           if (!navLink) continue;
           if (chapter === id) navLink.setAttribute('aria-current', 'page');
@@ -72,7 +71,7 @@
         const section = chapters.get(id).section ?? chapters.get('home').section;
         section.setAttribute('tabindex', '-1');
         section.focus({ preventScroll: true });
-        toolbar.scrollIntoView({ block: 'start', behavior: 'instant' });
+        section.scrollIntoView({ block: 'start', behavior: 'instant' });
       }
     }
     function goToChapter(id) {
@@ -85,7 +84,6 @@
     openTab('home');
     workspace.classList.add('workspace-ready');
     toolbar.hidden = false;
-    workspace.querySelector('[data-read-all]').hidden = false;
     picker.addEventListener('change', () => goToChapter(picker.value));
     document.addEventListener('click', event => {
       const link = event.target.closest('a[href^="#"]');
@@ -99,7 +97,7 @@
     window.addEventListener('hashchange', () => renderChapter());
     renderChapter();
     if (chapters.has(location.hash.slice(1))) {
-      requestAnimationFrame(() => toolbar.scrollIntoView({ block: 'start', behavior: 'instant' }));
+      requestAnimationFrame(() => chapters.get(location.hash.slice(1))?.section?.scrollIntoView());
     }
   }
   const jumpButton = document.querySelector('[data-quick-jump]');

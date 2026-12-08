@@ -1364,7 +1364,7 @@ main .section {
     .notebook-hero h1 { font-size: clamp(2.6rem, 12vw, 3.35rem); }
 }
 
-main > section[id] { scroll-margin-top: 96px; }
+main > section[id], .workspace-reading > section[id] { scroll-margin-top: 96px; }
 
 /* The cover introduces the person. The chapter index leads into the work. */
 .notebook-hero { padding-block: clamp(1.4rem, 4vw, 3.5rem); }

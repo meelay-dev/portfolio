@@ -15,8 +15,8 @@
     <title>Smart Food Locker · Turning operational complexity into usable workflows · Lillian Myint</title>
     <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
     <script src="../assets/theme.js"></script>
-    <link rel="stylesheet" href="../assets/style.css?v=language-1">
-    <script src="../assets/main.js?v=language-1" defer></script>
+    <link rel="stylesheet" href="../assets/style.css?v=story-1">
+    <script src="../assets/main.js?v=story-1" defer></script>
     <link rel="alternate" hreflang="ja" href="../ja/case-studies/smart-food-locker.html">
 </head>
 
@@ -51,9 +51,9 @@
                 <strong>ON THIS PAGE</strong><a href="#overview">Context</a><a href="#challenge">Challenge</a><a href="#contribution">My contribution</a><a href="#approach">Engineering approach</a><a href="#verification">Verification</a><a href="#lessons">Engineering reflection</a><a href="#boundaries">Scope</a>
             </aside>
             <article class="case-content">
-                <section id="overview"><h2>The context</h2><p>The application supported administration of food-locker products and orders.</p></section>
+                <section id="overview"><h2>The context</h2><p>A food locker is what customers see. My assignment focused on the work behind it: the tools administrators use to manage products, handle orders, and check sales.</p></section>
                 <section id="challenge"><h2>The engineering challenge</h2><p>The team needed screens for product management alongside order documents, QR codes and sales information.</p></section>
-                <section id="contribution"><h2>My contribution</h2><p>I built product listing, creation, category and option screens, added order-list PDF and QR-code generation, and implemented an administrative sales chart.</p></section>
+                <section id="contribution"><h2>My contribution</h2><p>I built the product list, registration, category, and option screens in Nuxt and Vue. I then added PDF export for order lists, QR-code generation, and a sales chart, integrating the admin screens with existing APIs.</p></section>
                 <section id="approach"><h2>The engineering approach</h2><p>The Nuxt/Vue screens integrated with existing APIs. The interfaces supported product updates, while the generated documents and sales view supported separate operational tasks.</p>
                     <figure class="story-diagram">
                         <figcaption>Conceptual workflow</figcaption>
@@ -61,7 +61,7 @@
                     </figure>
                 </section>
                 <section id="verification"><h2>Engineering verification</h2><p>My documented scope covers integrating the administrative screens with existing APIs and delivering the PDF, QR-code and sales views.</p></section>
-                <section id="lessons"><h2>Engineering reflection</h2><p>The project shows how an administrative interface can bring several operational tasks together around the workflows people already use.</p></section>
+                <section id="lessons"><h2>Engineering reflection</h2><p>I learned to organise an admin interface around specific tasks: updating a product, producing a document from an order list, or checking sales.</p></section>
                 <section id="boundaries"><h2>Scope and confidentiality</h2>
                     <p>This account describes my own contributions and uses a conceptual diagram to explain the workflow.</p><p>I did not design, modify, or own the database architecture.</p>
                 </section>

@@ -15,8 +15,8 @@
     <title>SEKAOKU マーケットプレイス · Web・API・モバイルをつなぐ開発 · Lillian Myint</title>
     <link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
     <script src="../../assets/theme.js"></script>
-    <link rel="stylesheet" href="../../assets/style.css?v=language-1">
-    <script src="../../assets/main.js?v=language-1" defer></script>
+    <link rel="stylesheet" href="../../assets/style.css?v=story-1">
+    <script src="../../assets/main.js?v=story-1" defer></script>
     <link rel="alternate" hreflang="en" href="../../case-studies/marketplace.html">
 </head>
 
@@ -49,9 +49,9 @@
                 <strong>このページの目次</strong><a href="#overview">背景</a><a href="#challenge">課題</a><a href="#contribution">担当したこと</a><a href="#approach">実装の進め方</a><a href="#verification">検証</a><a href="#lessons">開発を振り返って</a><a href="#boundaries">担当範囲</a>
             </aside>
             <article class="case-content">
-                <section id="overview"><h2>プロジェクトの背景</h2><p>SEKAOKUは、日本の出品者と海外の購入者をつなぐ越境オークション・ECサービスです。</p><ul><li><a class="inline-link" href="https://sekaoku.co.jp/company/business">製品の公開資料1</a></li></ul></section>
+                <section id="overview"><h2>プロジェクトの背景</h2><p>SEKAOKUは、日本の出品者と海外の購入者をつなぐサービスです。アカウントと住所管理の開発では、Web画面からバックエンドAPI、保存データまで携わりました。</p><ul><li><a class="inline-link" href="https://sekaoku.co.jp/company/business">製品の公開資料1</a></li></ul></section>
                 <section id="challenge"><h2>技術的な課題</h2><p>マーケットプレイスの機能は、Web画面、バックエンド、データベース、モバイルアプリにまたがっていました。</p></section>
-                <section id="contribution"><h2>担当したこと</h2><p>アカウントと住所管理の画面を開発・保守し、バックエンドAPIとデータベーステーブルを実装しました。Flutter製Androidアプリの開発にも携わり、サーバー側のメール送信とエラー通知を実装しました。</p></section>
+                <section id="contribution"><h2>担当したこと</h2><p>Vue.jsでアカウントと住所の画面を開発・保守し、Go APIとデータベーステーブルを実装しました。Flutter製Androidアプリの開発に加え、サーバー側のメール送信とエラー通知も担当しました。</p></section>
                 <section id="approach"><h2>実装の進め方</h2><p>利用者向けのVue.js画面とAndroidアプリに加え、バックエンドのGo APIやPostgreSQLを使うデータ処理にも携わりました。</p>
                     <figure class="story-diagram">
                         <figcaption>処理の流れ（概念図）</figcaption>
@@ -59,7 +59,7 @@
                     </figure>
                 </section>
                 <section id="verification"><h2>検証</h2><p>テストケースを作成し、画面とシステムの動作を検証しました。</p></section>
-                <section id="lessons"><h2>開発を振り返って</h2><p>変更を画面からサービス、保存データまで追うことで、影響範囲を把握しやすくなると学びました。</p></section>
+                <section id="lessons"><h2>開発を振り返って</h2><p>複数の層を担当した経験から、画面の変更だけでなく、送信されるリクエスト、保存される状態、エラー時に利用者に表示される内容まで追うようになりました。</p></section>
                 <section id="boundaries"><h2>担当範囲と機密情報</h2>
                     <p>ここでは自身の担当範囲を説明し、処理の流れは概念図で示しています。</p>
                 </section>

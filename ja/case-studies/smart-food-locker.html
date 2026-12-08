@@ -15,8 +15,8 @@
     <title>スマートフードロッカー · 商品・注文・売上の管理画面を開発 · Lillian Myint</title>
     <link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
     <script src="../../assets/theme.js"></script>
-    <link rel="stylesheet" href="../../assets/style.css?v=language-1">
-    <script src="../../assets/main.js?v=language-1" defer></script>
+    <link rel="stylesheet" href="../../assets/style.css?v=story-1">
+    <script src="../../assets/main.js?v=story-1" defer></script>
     <link rel="alternate" hreflang="en" href="../../case-studies/smart-food-locker.html">
 </head>
 
@@ -49,9 +49,9 @@
                 <strong>このページの目次</strong><a href="#overview">背景</a><a href="#challenge">課題</a><a href="#contribution">担当したこと</a><a href="#approach">実装の進め方</a><a href="#verification">検証</a><a href="#lessons">開発を振り返って</a><a href="#boundaries">担当範囲</a>
             </aside>
             <article class="case-content">
-                <section id="overview"><h2>プロジェクトの背景</h2><p>フードロッカーの商品と注文を管理するアプリケーションです。</p></section>
+                <section id="overview"><h2>プロジェクトの背景</h2><p>利用者の目に触れるのはフードロッカーです。私が担当したのは、その裏側で管理者が商品や注文を扱い、売上を確認するための機能でした。</p></section>
                 <section id="challenge"><h2>技術的な課題</h2><p>商品管理画面に加え、注文書類、QRコード、売上情報を扱う機能が必要でした。</p></section>
-                <section id="contribution"><h2>担当したこと</h2><p>商品一覧・登録・カテゴリ・オプションの画面を開発し、注文一覧のPDF出力、QRコード生成、管理者向け売上グラフを実装しました。</p></section>
+                <section id="contribution"><h2>担当したこと</h2><p>NuxtとVueで商品一覧・登録・カテゴリ・オプションの画面を開発しました。注文一覧のPDF出力、QRコード生成、売上グラフも実装し、管理画面を既存APIと連携しました。</p></section>
                 <section id="approach"><h2>実装の進め方</h2><p>Nuxt・Vueの画面を既存APIと連携しました。商品画面では商品情報を更新でき、帳票出力と売上画面はそれぞれ別の管理業務に対応しました。</p>
                     <figure class="story-diagram">
                         <figcaption>処理の流れ（概念図）</figcaption>
@@ -59,7 +59,7 @@
                     </figure>
                 </section>
                 <section id="verification"><h2>検証</h2><p>担当範囲は、管理画面と既存APIの連携、PDF出力、QRコード生成、売上画面の実装です。</p></section>
-                <section id="lessons"><h2>開発を振り返って</h2><p>既存の業務の流れに沿って、複数の管理作業を一つの管理画面にまとめる経験になりました。</p></section>
+                <section id="lessons"><h2>開発を振り返って</h2><p>商品情報を更新する、注文一覧から帳票を作成する、売上を確認する、といった具体的な作業に沿って管理画面を組み立てる経験になりました。</p></section>
                 <section id="boundaries"><h2>担当範囲と機密情報</h2>
                     <p>ここでは自身の担当範囲を説明し、処理の流れは概念図で示しています。</p><p>データベース構成の設計・変更・管理は担当範囲外でした。</p>
                 </section>

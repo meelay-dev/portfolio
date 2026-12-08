@@ -15,8 +15,8 @@
     <title>MELTz Rehabilitation · When software meets the physical world · Lillian Myint</title>
     <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
     <script src="../assets/theme.js"></script>
-    <link rel="stylesheet" href="../assets/style.css?v=language-1">
-    <script src="../assets/main.js?v=language-1" defer></script>
+    <link rel="stylesheet" href="../assets/style.css?v=story-1">
+    <script src="../assets/main.js?v=story-1" defer></script>
     <link rel="alternate" hreflang="ja" href="../ja/case-studies/rehabilitation.html">
 </head>
 
@@ -51,9 +51,9 @@
                 <strong>ON THIS PAGE</strong><a href="#overview">Context</a><a href="#challenge">Challenge</a><a href="#contribution">My contribution</a><a href="#approach">Engineering approach</a><a href="#verification">Verification</a><a href="#lessons">Engineering reflection</a><a href="#boundaries">Scope</a>
             </aside>
             <article class="case-content">
-                <section id="overview"><h2>The context</h2><p>MELTz is a robot-assisted hand rehabilitation system with an iPad application.</p><ul><li><a class="inline-link" href="https://frontact-gl.com/en/med-information/product/meltz/features/">Public product reference 1</a></li><li><a class="inline-link" href="https://frontact-gl.com/en/med-information/product/meltz/howto/">Public product reference 2</a></li></ul></section>
+                <section id="overview"><h2>The context</h2><p>On MELTz, the iPad was the interface to a hand rehabilitation robot. The app needed to turn signals coming from the device into something a person could read on screen.</p><ul><li><a class="inline-link" href="https://frontact-gl.com/en/med-information/product/meltz/features/">Public product reference 1</a></li><li><a class="inline-link" href="https://frontact-gl.com/en/med-information/product/meltz/howto/">Public product reference 2</a></li></ul></section>
                 <section id="challenge"><h2>The engineering challenge</h2><p>The application had to communicate with the robot and present EMG signals and robot force in the interface.</p></section>
-                <section id="contribution"><h2>My contribution</h2><p>I created the Flutter project, implemented robot communication and signal visualizations, and worked with a manager on the interface design. I also implemented log saving and S3 uploads, added English and Japanese support, and prepared TestFlight deployment.</p></section>
+                <section id="contribution"><h2>My contribution</h2><p>I set up the Flutter project and implemented communication with the robot, then visualised EMG signals and the force the robot applied. I worked with a manager on the interface and implemented log saving, S3 uploads, English and Japanese support, and TestFlight preparation.</p></section>
                 <section id="approach"><h2>The engineering approach</h2><p>The Flutter interface displayed signals received from the robot. Log saving and upload were separate app responsibilities that supported review outside the immediate interface.</p>
                     <figure class="story-diagram">
                         <figcaption>Conceptual workflow</figcaption>
@@ -61,7 +61,7 @@
                     </figure>
                 </section>
                 <section id="verification"><h2>Engineering verification</h2><p>I prepared TestFlight deployment. The public product references describe the application in use.</p></section>
-                <section id="lessons"><h2>Engineering reflection</h2><p>The project illustrates the engineering boundary between hardware communication and software feedback.</p></section>
+                <section id="lessons"><h2>Engineering reflection</h2><p>This project gave me a concrete way to think about a boundary I still look for: receiving data, presenting it to a user, and keeping a record are three separate jobs.</p></section>
                 <section id="boundaries"><h2>Scope and confidentiality</h2>
                     <p>This account describes my own contributions and uses a conceptual diagram to explain the workflow.</p>
                 </section>
